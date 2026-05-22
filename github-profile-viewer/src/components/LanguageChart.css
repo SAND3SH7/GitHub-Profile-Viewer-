@@ -1,0 +1,56 @@
+.chart-container {
+  padding: 20px;
+  border: 1px solid #d1d5db;
+  border-radius: 14px;
+
+  width: 100%;
+  margin-top: 20px;
+
+  background-color: #f8fbff;
+
+  box-sizing: border-box;
+}
+
+.progress-bar {
+  display: flex;
+  height: 16px;
+
+  border-radius: 20px;
+  overflow: hidden;
+
+  margin: 15px 0;
+  background-color: #e5e7eb;
+}
+
+.segment {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.label-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  font-size: 14px;
+  color: #374151;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.chart-container h3 {
+  margin: 0;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  color: #111827;
+}

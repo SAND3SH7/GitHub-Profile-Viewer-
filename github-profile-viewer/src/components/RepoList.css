@@ -1,0 +1,47 @@
+.repositories {
+  margin-top: 5px;
+  padding: 20px;
+}
+
+.repositories h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #ffffff;
+}
+
+.repo-container {
+  display: flex;
+  gap: 20px;
+  flex-direction: row;
+  flex-wrap: wrap;
+
+}
+
+.Repo-Box {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 20px;
+  width: 130px;
+  min-height: 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.Repo-Box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+}
+
+.Repo-Box h3 {
+  margin-bottom: 10px;
+  color: #38bdf8;
+  font-size: 22px;
+}
+
+.Repo-Box p {
+  color: #cbd5e1;
+  line-height: 1.5;
+  font-size: 15px;
+}

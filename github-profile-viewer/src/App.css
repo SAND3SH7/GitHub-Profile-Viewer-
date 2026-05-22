@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.box {
+  background-color: #c084fc;
+  min-height: 80vh;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.middle {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.middle-between {
+  flex: 1;
+  margin: 0 10px;
+}
